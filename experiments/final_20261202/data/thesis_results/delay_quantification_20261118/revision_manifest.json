@@ -1,0 +1,24 @@
+{
+  "full_paper_pages": 11,
+  "summary_pages": 3,
+  "source_before_sha256": "6731ac22e479a266cac2af8dcb9fe212196a92bb8493e378f60c7f6472ec33db",
+  "source_after_sha256": "f6c958a9d194a4f2d5f211973b2e114731dfe06eb68941c7e815bb799fc3ea0f",
+  "paper_pdf_sha256": "a34a98bd34f8a0cda9c245e5b24fb05de4188484a28657b6765301aefb40d50c",
+  "summary_pdf_sha256": "c42a12bee2cf5a4d8588f36b6942f235bd26cb128a9ec56e2e1e34e153079938",
+  "experiment": {
+    "conditions": 36,
+    "raw_callbacks": 230400,
+    "metric_rows": 180,
+    "noiseless_dynamics_rows": 36,
+    "metric_scope": "same-timestamp GT pose error + phase-derived tracking lag; not runtime latency"
+  },
+  "checks": [
+    "36 noisy conditions replay output agrees with production runner",
+    "known +/- phase shifts recovered",
+    "EMA calibrated on separate noiseless 1Hz streams only",
+    "all default filter outputs available; no gate rejection or reset",
+    "independent quantitative review passed",
+    "PDF references fonts and layout checked; no overfull boxes or missing glyphs"
+  ],
+  "important_result": "Default filter increases position error in fast motion despite lower static variation; no production defaults modified."
+}

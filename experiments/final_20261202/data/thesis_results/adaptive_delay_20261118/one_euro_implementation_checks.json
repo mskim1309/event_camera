@@ -1,0 +1,81 @@
+{
+  "independent_python_parity_irregular_noise_missing_long_gap": {
+    "samples": 1600,
+    "max_abs_position_error_mm": 2.4442670110147446e-12,
+    "tolerance_mm": 1e-09
+  },
+  "measurement_only_missing_and_reset_from_last_valid_measurement": {
+    "passed": true,
+    "missing_samples": 181,
+    "reset_indices": [
+      0,
+      1000
+    ]
+  },
+  "prefix_causality": {
+    "passed": true,
+    "identical_prefix_samples": 731,
+    "future_measurements_replaced": 869
+  },
+  "constant_input_is_exactly_constant_with_zero_speed": {
+    "passed": true
+  },
+  "reset_gap_boundary_us": {
+    "passed": true,
+    "reset_at_250000": false,
+    "reset_at_250001": true
+  },
+  "zero_beta_analytic_step_response": {
+    "passed": true,
+    "max_abs_error_mm": 3.552713678800501e-15
+  },
+  "invalid_cli_input_rejected": {
+    "passed": true,
+    "cases": [
+      "duplicate_timestamps",
+      "negative_timestamp",
+      "nan_position",
+      "infinite_missing_rotation",
+      "invalid_available",
+      "extra_fields",
+      "empty_input",
+      "zero_minimum_cutoff",
+      "negative_beta",
+      "zero_derivative_cutoff",
+      "nonfinite_config"
+    ]
+  },
+  "existing_pnp_stream_python_parity": [
+    {
+      "condition": "static_f0_100hz_seed43",
+      "max_abs_error_mm": 1.4424017535930034e-12
+    },
+    {
+      "condition": "sine_f1_100hz_seed43",
+      "max_abs_error_mm": 8.171241461241152e-13
+    },
+    {
+      "condition": "sine_f4_100hz_seed43",
+      "max_abs_error_mm": 7.389644451905042e-13
+    },
+    {
+      "condition": "static_f0_500hz_seed43",
+      "max_abs_error_mm": 7.524647571699461e-12
+    },
+    {
+      "condition": "sine_f1_500hz_seed43",
+      "max_abs_error_mm": 7.66320340517268e-12
+    },
+    {
+      "condition": "sine_f4_500hz_seed43",
+      "max_abs_error_mm": 6.430411758628907e-12
+    }
+  ],
+  "sources_sha256": {
+    "include/event_mocap/adaptive_position_filter.hpp": "81c4e98f3d8e3b00a58695932975acc6410c2fd0bdecc70693eb4ef6ae6af37d",
+    "app/adaptive_position_replay.cpp": "5730c4f001153dc3acb1eba94a2d0a512f30541b856e92fae8dd02c18c05ef28",
+    "CMakeLists.txt": "5f62d33c6f2547e3752f29bb6dcc0c1f92cb3799392f46599801c5ca2fa46884"
+  },
+  "build": "Release target adaptive_position_replay; Metavision SDK and Rerun disabled; Eigen-only target",
+  "all_passed": true
+}

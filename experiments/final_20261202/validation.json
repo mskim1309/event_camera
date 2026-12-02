@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-02",
+  "sdk_free_build_passed": true,
+  "replay_targets": [
+    "occlusion_replay",
+    "temporal_filter_replay",
+    "adaptive_position_replay"
+  ],
+  "occlusion_smoke_passed": true,
+  "pose_replay_smoke_checks_passed": 15,
+  "source_sha256": {
+    "event_mocap_unified/CMakeLists.txt": "5f62d33c6f2547e3752f29bb6dcc0c1f92cb3799392f46599801c5ca2fa46884",
+    "event_mocap_unified/app/occlusion_replay.cpp": "8a113120a9db6bc61501b5a7f2a8693cdd57c82af3295b8da43c6b1a570442cb",
+    "event_mocap_unified/app/temporal_filter_replay.cpp": "67737fc540640bcd805a928bc70db8e9b37280a43b5f7ad28b7a47e1f2df54a4",
+    "event_mocap_unified/app/adaptive_position_replay.cpp": "5730c4f001153dc3acb1eba94a2d0a512f30541b856e92fae8dd02c18c05ef28",
+    "event_mocap_unified/include/event_mocap/adaptive_position_filter.hpp": "81c4e98f3d8e3b00a58695932975acc6410c2fd0bdecc70693eb4ef6ae6af37d"
+  },
+  "frozen_evidence_files_verified": 74,
+  "restoration_checks": [
+    "copy missing inputs",
+    "skip identical inputs",
+    "refuse to overwrite a different input"
+  ],
+  "figure_regeneration": {
+    "scripts": 4,
+    "figures": 6,
+    "numeric_values_and_input_hashes_unchanged": true,
+    "rendered_figures_pixel_identical": true
+  },
+  "poster_regeneration": {
+    "slide_mm": [
+      841,
+      594
+    ],
+    "native_charts": 5,
+    "native_tables": 2,
+    "package_and_embedded_workbook_contents_unchanged": true
+  },
+  "published_artifact_sha256": {
+    "docs/thesis_final/졸업논문_최종본.tex": "1320544abeee3327e693e93a98b9a1c6dd0f9b192764d41616a5d9957f5db09c",
+    "docs/thesis_final/졸업논문_최종본.pdf": "9fa2861ea33eb547fdeff4f57302d169911045701d37c62811c83a0144e7b468",
+    "docs/poster_a1_landscape/논문발표포스터_A1_가로_미리보기.png": "0321894de7f6744d05a9e092476e537e51208e722ed800127e1ea534583a973f",
+    "docs/poster_a1_landscape/논문발표포스터_A1_가로_수정가능.pptx": "baf9a0c19cd438e8534fd1c4a800657d7a6d226743ba39ef02c895e313f327c4",
+    "docs/poster_a1_landscape/논문발표포스터_A1_가로_인쇄용.pdf": "1e62aacf59f01c7b2f9de6a3d8fd534f2811756d47ff3c2d4dbc44fadb81155b"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "full_run_jobs": 814,
+  "full_run_callbacks": 789052,
+  "per_phase_metric_rows": 3256,
+  "trace_invariants_checked": true,
+  "recorded_inputs_and_sources_unchanged": true,
+  "zero_noise_and_missing_measurement_smoke_passed": true,
+  "pdf_pages_visually_checked": 2,
+  "new_physical_occlusion_recording": false
+}

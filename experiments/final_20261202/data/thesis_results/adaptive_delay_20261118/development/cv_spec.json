@@ -1,0 +1,866 @@
+[
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_100hz_seed42.csv",
+      "min_image_margin_px": 203.17215089577508,
+      "min_depth_mm": 1423.8980286629082,
+      "samples": 2400
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_100hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_100hz_seed42",
+      "fs": 100,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_100hz_seed42.csv",
+      "min_image_margin_px": 203.48200072208914,
+      "min_depth_mm": 1423.9309794096698,
+      "samples": 2400
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_100hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f1_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 1.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f1_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f1_500hz_seed42.csv",
+      "min_image_margin_px": 202.92365012403138,
+      "min_depth_mm": 1423.897512365681,
+      "samples": 12000
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f1_500hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "sine_f4_500hz_seed42",
+      "fs": 500,
+      "kind": "sine",
+      "frequency_hz": 4.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/sine_f4_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/sine_f4_500hz_seed42.csv",
+      "min_image_margin_px": 202.837571372691,
+      "min_depth_mm": 1423.8975061717133,
+      "samples": 12000
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/sine_f4_500hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.53993048631207,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 2400
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_100hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_100hz_seed42",
+      "fs": 100,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_100hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_100hz_seed42.csv",
+      "min_image_margin_px": 240.97985968287614,
+      "min_depth_mm": 1450.0,
+      "samples": 2400
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_100hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "stop_reverse_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "stop_reverse",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/stop_reverse_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/stop_reverse_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.37667807601017,
+      "min_depth_mm": 1441.383604270026,
+      "samples": 12000
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/stop_reverse_f0_500hz_seed42_sigma1280000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 40000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma40000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 80000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma80000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 160000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma160000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 320000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma320000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 640000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma640000.csv"
+  },
+  {
+    "condition": {
+      "name": "static_f0_500hz_seed42",
+      "fs": 500,
+      "kind": "static",
+      "frequency_hz": 0.0,
+      "seed": 42,
+      "gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt.csv",
+      "direct_gt": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_gt_measurements.txt",
+      "observations": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/inputs/static_f0_500hz_seed42_observations.txt",
+      "pnp": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/delay_quantification_20261118/pnp/static_f0_500hz_seed42.csv",
+      "min_image_margin_px": 240.91966409654498,
+      "min_depth_mm": 1450.0,
+      "samples": 12000
+    },
+    "process_accel_std": 1280000,
+    "trace": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/thesis_results/adaptive_delay_20261118/development/static_f0_500hz_seed42_sigma1280000.csv"
+  }
+]

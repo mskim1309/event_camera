@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "production_trace_rows": 600,
+  "max_production_component_error": 6.821210263296962e-13,
+  "checks": [
+    "EMA tau=0 passthrough",
+    "closed-form position EMA",
+    "SO3 shortest path through +/-179deg",
+    "initial missing output",
+    "250ms prediction boundary",
+    "post-gap reset",
+    "CSV width and blank missing poses",
+    "5 malformed input rejection cases",
+    "3 invalid config rejection cases"
+  ]
+}

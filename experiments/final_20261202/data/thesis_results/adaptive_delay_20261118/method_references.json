@@ -1,0 +1,15 @@
+{
+  "one_euro": {
+    "authors": [
+      "Géry Casiez",
+      "Nicolas Roussel",
+      "Daniel Vogel"
+    ],
+    "year": 2012,
+    "title": "1 Euro Filter: A Simple Speed-based Low-pass Filter for Noisy Input in Interactive Systems",
+    "doi": "10.1145/2207676.2208639",
+    "primary_pdf": "https://gery.casiez.net/publications/CHI2012-casiez.pdf",
+    "author_project": "https://gery.casiez.net/1euro/",
+    "adaptation": "Shared norm of the causal smoothed 3D velocity selects one alpha for the position vector."
+  }
+}

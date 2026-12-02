@@ -1,0 +1,14 @@
+{
+  "runs": 48,
+  "callbacks": 345600,
+  "methods": [
+    "R0",
+    "R1_default",
+    "CV_lowlag",
+    "OneEuro_3D",
+    "Residual_blend"
+  ],
+  "metric_rows": 240,
+  "scope": "heldout observed-pose translation only; no production default changes",
+  "frozen_parameters_sha256": "4fd7c7f9c17bb70f0e63e9a2589f47c9bf0cfdbc389a367ae77eb020b2e25249"
+}

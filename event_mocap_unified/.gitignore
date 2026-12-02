@@ -1,4 +1,5 @@
 build/
+/build-occlusion/
 /result/
 /third_party/
 /scripts/__pycache__/

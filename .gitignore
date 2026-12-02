@@ -18,10 +18,24 @@ event_mocap/camera_pose/pose/
 event_mocap/3d_pose/pose/
 event_mocap/final/pose/
 event_mocap_unified/result/
-event_mocap_unified/thesis_results/**/*.csv
-event_mocap_unified/thesis_results/**/*.png
-event_mocap_unified/thesis_results/**/*.json
-event_mocap_unified/thesis_results/**/*.docx
+event_mocap_unified/thesis_results/
+
+# Local drafting, rendering and office conversion artifacts.
+/output/
+/tmp/
+/st??????
+*.aux
+*.out
+*.synctex.gz
+*.log
+
+# Machine-local tools and credentials.
+/.codex/
+/.agents/
+/.aws/
+.env
+.env.*
+!.env.example
 
 # Downloaded or independently versioned third-party dependencies
 event_mocap/Pangolin/

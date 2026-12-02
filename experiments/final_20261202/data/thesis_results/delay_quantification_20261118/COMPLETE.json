@@ -1,0 +1,7 @@
+{
+  "conditions": 36,
+  "raw_callbacks": 230400,
+  "metric_rows": 180,
+  "noiseless_dynamics_rows": 36,
+  "metric_scope": "same-timestamp GT pose error + phase-derived tracking lag; not runtime latency"
+}

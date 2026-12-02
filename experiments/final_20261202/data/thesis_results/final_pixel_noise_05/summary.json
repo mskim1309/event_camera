@@ -1,0 +1,58 @@
+{
+  "experiment_type": "production_matched_simulation",
+  "metadata": {
+    "estimator": "iterative PnP with previous raw-pose initialisation",
+    "ransac_failures": 0,
+    "pnp_failures": 0,
+    "marker_count": 4,
+    "simulation": {
+      "trajectory": "circular",
+      "duration_s": 10.0,
+      "rate_hz": 100.0,
+      "pixel_noise_px": 0.5,
+      "timestamp_jitter_us": 0.0,
+      "correlated_noise_px": 0.0,
+      "correlated_noise_rho": 0.85,
+      "outlier_probability": 0.0,
+      "outlier_std_px": 8.0,
+      "seed": 42
+    }
+  },
+  "filter_config": {
+    "process_accel_std_mm_s2": 10000.0,
+    "measurement_std_mm": 15.0,
+    "gate_chi2": 16.27,
+    "hard_gate_chi2": 81.0,
+    "orientation_alpha": 0.35,
+    "orientation_beta": 0.025,
+    "orientation_gate_deg": 180.0,
+    "orientation_hard_gate_deg": 360.0,
+    "reset_gap_s": 0.25
+  },
+  "metrics": {
+    "production_warmstart_pnp": {
+      "samples": 1000,
+      "position_rmse_mm": 12.963222287348943,
+      "position_median_mm": 10.988379756465875,
+      "position_p95_mm": 21.978643804464497,
+      "rotation_rmse_deg": 1.3699931154285274,
+      "rotation_median_deg": 1.158571923607051,
+      "rotation_p95_deg": 2.325985594617686,
+      "position_outlier_rate_percent": 0.0
+    },
+    "robust_temporal_filter": {
+      "samples": 1000,
+      "position_rmse_mm": 6.7680477722885035,
+      "position_median_mm": 5.682184773540714,
+      "position_p95_mm": 11.352221260826763,
+      "rotation_rmse_deg": 0.7153892943368323,
+      "rotation_median_deg": 0.5698382066504664,
+      "rotation_p95_deg": 1.1849574442779167,
+      "position_outlier_rate_percent": 0.0
+    }
+  },
+  "filter_diagnostics": {
+    "translation_rejection_rate_percent": 0.0,
+    "rotation_rejection_rate_percent": 0.0
+  }
+}

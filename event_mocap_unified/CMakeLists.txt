@@ -78,6 +78,26 @@ endif()
 add_executable(event_mocap_unified app/main.cpp)
 target_link_libraries(event_mocap_unified event_mocap_lib)
 
+# Replays timestamped 2D observations through the production estimator/filter.
+# This experiment target requires no event-camera SDK.
+add_executable(occlusion_replay
+  app/occlusion_replay.cpp src/config_loader.cpp src/pose_estimator.cpp)
+target_include_directories(occlusion_replay PRIVATE
+  ${PROJECT_SOURCE_DIR}/include ${PROJECT_SOURCE_DIR}/src)
+target_link_libraries(occlusion_replay PRIVATE
+  Eigen3::Eigen ${OpenCV_LIBS} ${CERES_LIBRARIES} glog::glog)
+
+# Applies the production filter to reusable pose streams for delay analysis.
+add_executable(temporal_filter_replay app/temporal_filter_replay.cpp)
+target_include_directories(temporal_filter_replay PRIVATE
+  ${PROJECT_SOURCE_DIR}/include ${PROJECT_SOURCE_DIR}/src)
+target_link_libraries(temporal_filter_replay PRIVATE Eigen3::Eigen ${OpenCV_LIBS})
+
+# Standalone position-only adaptive-filter experiment (no camera SDK required).
+add_executable(adaptive_position_replay app/adaptive_position_replay.cpp)
+target_include_directories(adaptive_position_replay PRIVATE ${PROJECT_SOURCE_DIR}/include)
+target_link_libraries(adaptive_position_replay PRIVATE Eigen3::Eigen)
+
 # 2D tracking viewer (requires MetavisionSDK + UI)
 if(MetavisionSDK_FOUND)
   find_package(MetavisionSDK COMPONENTS ui QUIET)

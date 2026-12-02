@@ -1,0 +1,10 @@
+{
+  "callbacks": 14266,
+  "original_pnp_count": 12895,
+  "replay_pnp_count": 12888,
+  "availability_disagreements": 55,
+  "common_pose_count": 12864,
+  "common_position_difference_median_mm": 0.0077641957974387485,
+  "common_position_difference_p95_mm": 0.02678852870511532,
+  "note": "Original diagnostics round UV coordinates; the reconstructed baseline is used for every ablation."
+}

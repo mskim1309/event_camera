@@ -1,0 +1,967 @@
+{
+  "schema_version": "1.0",
+  "language": "ko",
+  "metadata": {
+    "title": "능동 LED 마커 기반 이벤트 카메라 포즈 추정의 오차 분석과 시간 필터를 이용한 포즈 안정화",
+    "author": "김민성",
+    "affiliation": "서울대학교 로봇비전연구실",
+    "affiliation_english": "Robot Vision Lab, SNU",
+    "advisor": "",
+    "contact": "",
+    "department": "",
+    "source_paper": "docs/thesis_final/졸업논문_최종본.tex"
+  },
+  "methods": {
+    "R0": "포즈 검사를 통과한 PnP 결과",
+    "R1": "기본 시간 필터 출력",
+    "R1-L": "위치 필터의 가속도 노이즈 파라미터만 높인 저지연 설정",
+    "default_process_accel_std_mm_s2": 10000,
+    "lowlag_process_accel_std_mm_s2": 160000,
+    "measurement_std_mm": 15,
+    "max_prediction_ms": 250
+  },
+  "simulation_filter": {
+    "chapter": "V",
+    "metric": "GT 대비 위치 RMSE",
+    "unit": "mm",
+    "conditions": [
+      {
+        "id": "pixel_noise",
+        "label": "픽셀 노이즈",
+        "detail": "표준편차 0.5 px",
+        "raw_position_rmse_mm": 12.963222287348943,
+        "filtered_position_rmse_mm": 6.7680477722885035,
+        "position_rmse_reduction_percent": 47.79039021113161,
+        "raw_rotation_rmse_deg": 1.3699931154285274,
+        "filtered_rotation_rmse_deg": 0.7153892943368323,
+        "display": {
+          "raw_position_rmse_mm": "12.96",
+          "filtered_position_rmse_mm": "6.77",
+          "position_rmse_reduction_percent": "47.8"
+        },
+        "source_id": "sim_pixel_noise"
+      },
+      {
+        "id": "timestamp_jitter",
+        "label": "타임스탬프 지터",
+        "detail": "LED별 관측 시각 차이 ±1 ms",
+        "raw_position_rmse_mm": 7.529287598951767,
+        "filtered_position_rmse_mm": 4.615779814099214,
+        "position_rmse_reduction_percent": 38.695663388634195,
+        "raw_rotation_rmse_deg": 0.7778704268671609,
+        "filtered_rotation_rmse_deg": 0.47254344578438234,
+        "display": {
+          "raw_position_rmse_mm": "7.53",
+          "filtered_position_rmse_mm": "4.62",
+          "position_rmse_reduction_percent": "38.7"
+        },
+        "source_id": "sim_timestamp_jitter"
+      },
+      {
+        "id": "combined",
+        "label": "복합 노이즈",
+        "detail": "픽셀·관측 시각·상관 노이즈와 이상치",
+        "raw_position_rmse_mm": 45.18600566949339,
+        "filtered_position_rmse_mm": 17.563687844479503,
+        "position_rmse_reduction_percent": 61.13024910201933,
+        "raw_rotation_rmse_deg": 4.800043905187336,
+        "filtered_rotation_rmse_deg": 2.443610682281855,
+        "display": {
+          "raw_position_rmse_mm": "45.19",
+          "filtered_position_rmse_mm": "17.56",
+          "position_rmse_reduction_percent": "61.1"
+        },
+        "source_id": "sim_combined"
+      }
+    ],
+    "same_measurements_before_after": true,
+    "runs_per_condition": 1,
+    "seed": 42,
+    "samples_per_condition": 1000,
+    "note": "반복형 PnP 결과에 같은 시간 필터를 적용한 비교이며, 실제 처리의 재투영 검사와 Ceres 최적화는 포함하지 않는다."
+  },
+  "real_data": {
+    "recordings": 1,
+    "duration_approx_s": 29,
+    "led_count": 6,
+    "external_gt": false,
+    "callbacks": 14266,
+    "raw_pose_count": 12895,
+    "filtered_output_count": 14148,
+    "prediction_count": 1253,
+    "missing_output_count": 118,
+    "raw_output_percent": 90.38973783821675,
+    "filtered_output_percent": 99.17285854479181,
+    "raw_short_time_position_rms_mm": 16.393786120221215,
+    "filtered_short_time_position_rms_mm": 0.7346321140175066,
+    "short_time_position_rms_reduction_percent": 95.51883799977504,
+    "short_time_samples": 12775,
+    "max_prediction_span_ms": 241.677,
+    "display": {
+      "raw_output_percent": "90.39",
+      "filtered_output_percent": "99.17",
+      "raw_short_time_position_rms_mm": "16.39",
+      "filtered_short_time_position_rms_mm": "0.73",
+      "short_time_position_rms_reduction_percent": "95.5"
+    },
+    "metric_definition": "같은 PnP 측정 시점에서 앞뒤 위치를 시간 가중 보간한 값과 가운데 위치의 거리 RMS. GT 대비 위치 오차가 아니다.",
+    "source_id": "real_runtime"
+  },
+  "occlusion": {
+    "simulation_runs": 792,
+    "real_replay_runs": 22,
+    "simulation_window_s": [
+      2,
+      4
+    ],
+    "real_window_s": [
+      5,
+      20
+    ],
+    "window_right_open": true,
+    "simulation": [
+      {
+        "hidden_led_count": 0,
+        "label": "LED를 가리지 않았을 때",
+        "runs": 36,
+        "callbacks": 7200,
+        "raw_pnp_percent": 99.97222222222223,
+        "final_output_percent": 100.0,
+        "prediction_output_percent": 0.027777777777777776,
+        "display": {
+          "raw_pnp_percent": "99.97",
+          "final_output_percent": "100.00",
+          "prediction_output_percent": "0.03",
+          "within_threshold_output_percent": "98.49"
+        },
+        "source_id": "occlusion_overall",
+        "within_threshold_output_percent": 98.48611111111111,
+        "output_position_rmse_mm": 13.735309519472493,
+        "output_rotation_rmse_deg": 0.3500464956391486
+      },
+      {
+        "hidden_led_count": 1,
+        "label": "LED 1개를 가렸을 때",
+        "runs": 216,
+        "callbacks": 43200,
+        "raw_pnp_percent": 80.53472222222223,
+        "final_output_percent": 99.93981481481481,
+        "prediction_output_percent": 19.40509259259259,
+        "display": {
+          "raw_pnp_percent": "80.53",
+          "final_output_percent": "99.94",
+          "prediction_output_percent": "19.41",
+          "within_threshold_output_percent": "92.82"
+        },
+        "source_id": "occlusion_overall",
+        "within_threshold_output_percent": 92.81944444444444,
+        "output_position_rmse_mm": 31.290883827922638,
+        "output_rotation_rmse_deg": 0.4600726677869048
+      },
+      {
+        "hidden_led_count": 2,
+        "label": "LED 2개를 가렸을 때",
+        "runs": 540,
+        "callbacks": 108000,
+        "raw_pnp_percent": 78.97685185185185,
+        "final_output_percent": 94.81666666666666,
+        "prediction_output_percent": 15.839814814814815,
+        "display": {
+          "raw_pnp_percent": "78.98",
+          "final_output_percent": "94.82",
+          "prediction_output_percent": "15.84",
+          "within_threshold_output_percent": "87.59"
+        },
+        "source_id": "occlusion_overall",
+        "within_threshold_output_percent": 87.58703703703704,
+        "output_position_rmse_mm": 34.5911854025255,
+        "output_rotation_rmse_deg": 4.270175256502456
+      }
+    ],
+    "real_replay": [
+      {
+        "hidden_led_count": 0,
+        "label": "LED를 가리지 않았을 때",
+        "runs": 1,
+        "callbacks": 7449,
+        "raw_pnp_percent": 92.41508927372801,
+        "final_output_percent": 100.0,
+        "prediction_output_percent": 7.584910726271983,
+        "display": {
+          "raw_pnp_percent": "92.42",
+          "final_output_percent": "100.00",
+          "prediction_output_percent": "7.58"
+        },
+        "source_id": "occlusion_overall"
+      },
+      {
+        "hidden_led_count": 1,
+        "label": "LED 1개를 가렸을 때",
+        "runs": 6,
+        "callbacks": 44694,
+        "raw_pnp_percent": 80.66630867677988,
+        "final_output_percent": 99.92840202264286,
+        "prediction_output_percent": 19.26209334586298,
+        "display": {
+          "raw_pnp_percent": "80.67",
+          "final_output_percent": "99.93",
+          "prediction_output_percent": "19.26"
+        },
+        "source_id": "occlusion_overall"
+      },
+      {
+        "hidden_led_count": 2,
+        "label": "LED 2개를 가렸을 때",
+        "runs": 15,
+        "callbacks": 111735,
+        "raw_pnp_percent": 52.563655076744084,
+        "final_output_percent": 90.32532330961651,
+        "prediction_output_percent": 37.761668232872424,
+        "display": {
+          "raw_pnp_percent": "52.56",
+          "final_output_percent": "90.33",
+          "prediction_output_percent": "37.76"
+        },
+        "source_id": "occlusion_overall"
+      }
+    ],
+    "heatmap": {
+      "title": "LED 2개를 가렸을 때 기준 이내 출력 비율",
+      "hidden_led_count": 2,
+      "row_ids": [
+        "original",
+        "compact_xy",
+        "shallow_z",
+        "staggered"
+      ],
+      "row_labels": [
+        "기준 배치",
+        "평면 폭을 절반으로 줄인 배치",
+        "높이 차이를 1/4로 줄인 배치",
+        "비대칭 3차원 배치"
+      ],
+      "column_ids": [
+        "front_1500",
+        "oblique_1500",
+        "front_2500"
+      ],
+      "column_labels": [
+        "정면 1.5 m",
+        "사선 1.5 m",
+        "정면 2.5 m"
+      ],
+      "values_percent": [
+        [
+          98.72222222222223,
+          99.43333333333334,
+          87.44444444444444
+        ],
+        [
+          86.83333333333333,
+          99.8,
+          71.23333333333333
+        ],
+        [
+          87.67777777777778,
+          97.14444444444445,
+          23.966666666666665
+        ],
+        [
+          99.72222222222223,
+          100.0,
+          99.06666666666666
+        ]
+      ],
+      "display_percent": [
+        [
+          "98.72",
+          "99.43",
+          "87.44"
+        ],
+        [
+          "86.83",
+          "99.80",
+          "71.23"
+        ],
+        [
+          "87.68",
+          "97.14",
+          "23.97"
+        ],
+        [
+          "99.72",
+          "100.00",
+          "99.07"
+        ]
+      ],
+      "cell_runs": 45,
+      "cell_callbacks": 9000,
+      "cells": [
+        {
+          "layout_id": "original",
+          "view_id": "front_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 98.72222222222223,
+          "final_output_percent": 98.97777777777777,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "original",
+          "view_id": "oblique_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 99.43333333333334,
+          "final_output_percent": 99.7,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "original",
+          "view_id": "front_2500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 87.44444444444444,
+          "final_output_percent": 94.33333333333333,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "compact_xy",
+          "view_id": "front_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 86.83333333333333,
+          "final_output_percent": 87.5111111111111,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "compact_xy",
+          "view_id": "oblique_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 99.8,
+          "final_output_percent": 100.0,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "compact_xy",
+          "view_id": "front_2500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 71.23333333333333,
+          "final_output_percent": 77.52222222222223,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "shallow_z",
+          "view_id": "front_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 87.67777777777778,
+          "final_output_percent": 91.43333333333334,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "shallow_z",
+          "view_id": "oblique_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 97.14444444444445,
+          "final_output_percent": 100.0,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "shallow_z",
+          "view_id": "front_2500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 23.966666666666665,
+          "final_output_percent": 88.33333333333333,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "staggered",
+          "view_id": "front_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 99.72222222222223,
+          "final_output_percent": 99.9888888888889,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "staggered",
+          "view_id": "oblique_1500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 100.0,
+          "final_output_percent": 100.0,
+          "source_id": "occlusion_layout_view"
+        },
+        {
+          "layout_id": "staggered",
+          "view_id": "front_2500",
+          "runs": 45,
+          "callbacks": 9000,
+          "within_threshold_output_percent": 99.06666666666666,
+          "final_output_percent": 100.0,
+          "source_id": "occlusion_layout_view"
+        }
+      ],
+      "source_id": "occlusion_layout_view"
+    },
+    "good_output_definition": {
+      "position_error_max_mm": 50,
+      "rotation_error_max_deg": 5,
+      "both_required": true,
+      "denominator": "좌표 제거 구간의 모든 처리 시점",
+      "missing_output_is_failure": true
+    },
+    "note": "검출 이후 일부 LED 영상 좌표를 제거한 실험이다. 물리적 가림 촬영이나 LED 검출·ID 재획득 실험이 아니다. 가림 결과는 기본 설정 R1의 결과이다."
+  },
+  "dynamic": {
+    "source_id": "dynamic_heldout",
+    "independent_runs": 48,
+    "evaluation_seeds": [
+      101,
+      102,
+      103
+    ],
+    "runs_per_condition": 3,
+    "duration_s": 24,
+    "evaluation_window_s": [
+      4,
+      24
+    ],
+    "settings_frozen_before_evaluation": true,
+    "main_condition": {
+      "processing_rate_hz": 100,
+      "motion_frequency_hz": 4,
+      "rows": [
+        {
+          "method_id": "R0",
+          "symbol": "R0",
+          "label": "필터 적용 전",
+          "position_phase_delay_ms": 0.01830797400900228,
+          "position_rmse_mm": 8.52590241727509,
+          "position_amplitude_ratio": 0.9995757963973718,
+          "static_centered_rms_mm": 7.5375487200978055,
+          "runs": 3,
+          "display": {
+            "position_phase_delay_ms": "0.02",
+            "position_rmse_mm": "8.53",
+            "position_amplitude_ratio": "1.000",
+            "static_centered_rms_mm": "7.54"
+          }
+        },
+        {
+          "method_id": "R1_default",
+          "symbol": "R1",
+          "label": "기본 설정",
+          "position_phase_delay_ms": 20.66567649468867,
+          "position_rmse_mm": 36.22548576285608,
+          "position_amplitude_ratio": 1.1697890845336343,
+          "static_centered_rms_mm": 3.6704320793852574,
+          "runs": 3,
+          "display": {
+            "position_phase_delay_ms": "20.67",
+            "position_rmse_mm": "36.23",
+            "position_amplitude_ratio": "1.170",
+            "static_centered_rms_mm": "3.67"
+          }
+        },
+        {
+          "method_id": "CV_lowlag",
+          "symbol": "R1-L",
+          "label": "저지연 설정",
+          "position_phase_delay_ms": 0.4283191691311179,
+          "position_rmse_mm": 7.250363807272142,
+          "position_amplitude_ratio": 1.0266133312770827,
+          "static_centered_rms_mm": 6.224063152327339,
+          "runs": 3,
+          "display": {
+            "position_phase_delay_ms": "0.43",
+            "position_rmse_mm": "7.25",
+            "position_amplitude_ratio": "1.027",
+            "static_centered_rms_mm": "6.22"
+          }
+        }
+      ]
+    },
+    "lowlag_limit": {
+      "processing_rate_hz": 500,
+      "motion_frequency_hz": 6,
+      "position_phase_delay_ms": 1.4066251504374867,
+      "display_position_phase_delay_ms": "1.41",
+      "note": "시험한 모든 운동에서 1 ms 미만 지연을 달성한 것은 아니다."
+    },
+    "sine_series": [
+      {
+        "fs": 100,
+        "frequency_hz": 0.75,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.3441156735101381,
+        "position_phase_delay_ms_min": -0.5497591705220504,
+        "position_phase_delay_ms_max": -0.2259555226287995,
+        "position_rmse_mm": 7.574049485333306,
+        "position_rmse_mm_min": 7.450088728532394,
+        "position_rmse_mm_max": 7.726714088522579,
+        "symbol": "R0"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 0.75,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 1.1257861586442826,
+        "position_phase_delay_ms_min": 0.9303533207927159,
+        "position_phase_delay_ms_max": 1.24450100983998,
+        "position_rmse_mm": 4.030729912488634,
+        "position_rmse_mm_min": 3.9528467618923107,
+        "position_rmse_mm_max": 4.1644934941774325,
+        "symbol": "R1"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 0.75,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": -0.32806385732322235,
+        "position_phase_delay_ms_min": -0.5318898679892432,
+        "position_phase_delay_ms_max": -0.2125986432177692,
+        "position_rmse_mm": 6.2555066879506915,
+        "position_rmse_mm_min": 6.192186531252095,
+        "position_rmse_mm_max": 6.378877917424271,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 1.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.027712520559555236,
+        "position_phase_delay_ms_min": -0.4524257429546586,
+        "position_phase_delay_ms_max": 0.5935477408464147,
+        "position_rmse_mm": 7.608213396129173,
+        "position_rmse_mm_min": 7.496132372770553,
+        "position_rmse_mm_max": 7.7526363655284705,
+        "symbol": "R0"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 1.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 2.5455563331265862,
+        "position_phase_delay_ms_min": 2.1120173718722297,
+        "position_phase_delay_ms_max": 3.1745300701344563,
+        "position_rmse_mm": 4.785278497986657,
+        "position_rmse_mm_min": 4.663347506423106,
+        "position_rmse_mm_max": 4.8781307564528795,
+        "symbol": "R1"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 1.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": -0.00043755805012685167,
+        "position_phase_delay_ms_min": -0.42445971914346153,
+        "position_phase_delay_ms_max": 0.6221417752345203,
+        "position_rmse_mm": 6.2851355158536295,
+        "position_rmse_mm_min": 6.217359145284999,
+        "position_rmse_mm_max": 6.398365222503164,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 3.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.00012787214195196747,
+        "position_phase_delay_ms_min": -0.0953869419090804,
+        "position_phase_delay_ms_max": 0.0549544047332917,
+        "position_rmse_mm": 8.107027376060651,
+        "position_rmse_mm_min": 8.034908622515655,
+        "position_rmse_mm_max": 8.212965191507367,
+        "symbol": "R0"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 3.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 15.893125811590599,
+        "position_phase_delay_ms_min": 15.801022376597865,
+        "position_phase_delay_ms_max": 15.95038278115974,
+        "position_rmse_mm": 24.582108800373305,
+        "position_rmse_mm_min": 24.55804120540598,
+        "position_rmse_mm_max": 24.602460068493137,
+        "symbol": "R1"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 3.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.2338346974101433,
+        "position_phase_delay_ms_min": 0.13888218201260352,
+        "position_phase_delay_ms_max": 0.2883069707311977,
+        "position_rmse_mm": 6.773815242680364,
+        "position_rmse_mm_min": 6.708838384600069,
+        "position_rmse_mm_max": 6.8342178547566945,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 4.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": 0.01830797400900228,
+        "position_phase_delay_ms_min": -0.09827049135560159,
+        "position_phase_delay_ms_max": 0.14342195541718747,
+        "position_rmse_mm": 8.52590241727509,
+        "position_rmse_mm_min": 8.417464295590895,
+        "position_rmse_mm_max": 8.643870787134546,
+        "symbol": "R0"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 4.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 20.66567649468867,
+        "position_phase_delay_ms_min": 20.546147662030823,
+        "position_phase_delay_ms_max": 20.82478094177326,
+        "position_rmse_mm": 36.22548576285608,
+        "position_rmse_mm_min": 36.02753723820225,
+        "position_rmse_mm_max": 36.50825558123776,
+        "symbol": "R1"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 4.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.4283191691311179,
+        "position_phase_delay_ms_min": 0.31188228910782706,
+        "position_phase_delay_ms_max": 0.5530370427971569,
+        "position_rmse_mm": 7.250363807272142,
+        "position_rmse_mm_min": 7.149796936515967,
+        "position_rmse_mm_max": 7.390852808881772,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 6.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.002004658719620222,
+        "position_phase_delay_ms_min": -0.08264428476450698,
+        "position_phase_delay_ms_max": 0.08399524868582882,
+        "position_rmse_mm": 9.690345237575803,
+        "position_rmse_mm_min": 9.613770702877963,
+        "position_rmse_mm_max": 9.774328924397894,
+        "symbol": "R0"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 6.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 25.4390500524721,
+        "position_phase_delay_ms_min": 25.38253030910161,
+        "position_phase_delay_ms_max": 25.52167999505242,
+        "position_rmse_mm": 53.16150537527924,
+        "position_rmse_mm_min": 53.101797582809425,
+        "position_rmse_mm_max": 53.22093660177745,
+        "symbol": "R1"
+      },
+      {
+        "fs": 100,
+        "frequency_hz": 6.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.8829909273120528,
+        "position_phase_delay_ms_min": 0.8021887884035299,
+        "position_phase_delay_ms_max": 0.9692190200032912,
+        "position_rmse_mm": 8.980423305336222,
+        "position_rmse_mm_min": 8.950414732721734,
+        "position_rmse_mm_max": 9.023428760423089,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 0.75,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": 0.04067473696309835,
+        "position_phase_delay_ms_min": -0.08843362094555031,
+        "position_phase_delay_ms_max": 0.1829700887337824,
+        "position_rmse_mm": 7.709427476502314,
+        "position_rmse_mm_min": 7.694430221974684,
+        "position_rmse_mm_max": 7.722929304785487,
+        "symbol": "R0"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 0.75,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 1.7352503017509484,
+        "position_phase_delay_ms_min": 1.6149434992154397,
+        "position_phase_delay_ms_max": 1.8737028939412286,
+        "position_rmse_mm": 2.675483020180638,
+        "position_rmse_mm_min": 2.6459400104594484,
+        "position_rmse_mm_max": 2.712610905223499,
+        "symbol": "R1"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 0.75,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.06599233763807395,
+        "position_phase_delay_ms_min": -0.0686392056785886,
+        "position_phase_delay_ms_max": 0.20945743609541867,
+        "position_rmse_mm": 3.433803965543891,
+        "position_rmse_mm_min": 3.414626231345066,
+        "position_rmse_mm_max": 3.448111729745747,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 1.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": 0.07293052032019613,
+        "position_phase_delay_ms_min": -0.03355622206154826,
+        "position_phase_delay_ms_max": 0.17232054590538104,
+        "position_rmse_mm": 7.731480464551994,
+        "position_rmse_mm_min": 7.71312092212379,
+        "position_rmse_mm_max": 7.746491010055403,
+        "symbol": "R0"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 1.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 3.0234690090421132,
+        "position_phase_delay_ms_min": 2.9140383284509683,
+        "position_phase_delay_ms_max": 3.129383813060704,
+        "position_rmse_mm": 3.96543580228801,
+        "position_rmse_mm_min": 3.9636246033861275,
+        "position_rmse_mm_max": 3.9667458599048873,
+        "symbol": "R1"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 1.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.11720307540126851,
+        "position_phase_delay_ms_min": 0.011596312276960397,
+        "position_phase_delay_ms_max": 0.21240945165366446,
+        "position_rmse_mm": 3.4474660064559903,
+        "position_rmse_mm_min": 3.44142109988239,
+        "position_rmse_mm_max": 3.4535575417277347,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 3.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.013241054439442726,
+        "position_phase_delay_ms_min": -0.019437643115564337,
+        "position_phase_delay_ms_max": -0.003551250360745443,
+        "position_rmse_mm": 8.223467047542162,
+        "position_rmse_mm_min": 8.19782791503736,
+        "position_rmse_mm_max": 8.266679671067212,
+        "symbol": "R0"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 3.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 17.758543060452922,
+        "position_phase_delay_ms_min": 17.751082203098484,
+        "position_phase_delay_ms_max": 17.767628437359225,
+        "position_rmse_mm": 28.154593860131836,
+        "position_rmse_mm_min": 28.0876129882709,
+        "position_rmse_mm_max": 28.269857650353497,
+        "symbol": "R1"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 3.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.3710219638799468,
+        "position_phase_delay_ms_min": 0.3651172025767087,
+        "position_phase_delay_ms_max": 0.38193705980126513,
+        "position_rmse_mm": 4.08056744967287,
+        "position_rmse_mm_min": 4.029820792846014,
+        "position_rmse_mm_max": 4.149487539069242,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 4.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.012992988590199914,
+        "position_phase_delay_ms_min": -0.09144738787614709,
+        "position_phase_delay_ms_max": 0.06494421296387268,
+        "position_rmse_mm": 8.641806769809511,
+        "position_rmse_mm_min": 8.633095301901092,
+        "position_rmse_mm_max": 8.649841800849659,
+        "symbol": "R0"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 4.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 23.089871150442367,
+        "position_phase_delay_ms_min": 23.00945259949856,
+        "position_phase_delay_ms_max": 23.158913135529637,
+        "position_rmse_mm": 41.66464268915143,
+        "position_rmse_mm_min": 41.548597544202174,
+        "position_rmse_mm_max": 41.755346423586346,
+        "symbol": "R1"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 4.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 0.6551681192523234,
+        "position_phase_delay_ms_min": 0.5755265103876457,
+        "position_phase_delay_ms_max": 0.7333268558399402,
+        "position_rmse_mm": 5.026170888810743,
+        "position_rmse_mm_min": 5.005594050411832,
+        "position_rmse_mm_max": 5.063300339763622,
+        "symbol": "R1-L"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 6.0,
+        "method": "R0",
+        "runs": 3,
+        "position_phase_delay_ms": -0.006750113514299748,
+        "position_phase_delay_ms_min": -0.04263748706904143,
+        "position_phase_delay_ms_max": 0.028345233369667863,
+        "position_rmse_mm": 9.75365589345496,
+        "position_rmse_mm_min": 9.740316071828563,
+        "position_rmse_mm_max": 9.762853450135635,
+        "symbol": "R0"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 6.0,
+        "method": "R1_default",
+        "runs": 3,
+        "position_phase_delay_ms": 29.659235957826116,
+        "position_phase_delay_ms_min": 29.62626076110784,
+        "position_phase_delay_ms_max": 29.70015227447386,
+        "position_rmse_mm": 61.03285377834781,
+        "position_rmse_mm_min": 60.926836890348774,
+        "position_rmse_mm_max": 61.12144550656276,
+        "symbol": "R1"
+      },
+      {
+        "fs": 500,
+        "frequency_hz": 6.0,
+        "method": "CV_lowlag",
+        "runs": 3,
+        "position_phase_delay_ms": 1.4066251504374867,
+        "position_phase_delay_ms_min": 1.3708960496099347,
+        "position_phase_delay_ms_max": 1.442426519669301,
+        "position_rmse_mm": 8.302804877322288,
+        "position_rmse_mm_min": 8.271424507595365,
+        "position_rmse_mm_max": 8.360677989215047,
+        "symbol": "R1-L"
+      }
+    ],
+    "latency_definition": "GT와 출력의 x축 위치 정현파를 맞춰 얻은 위상 차이를 시간으로 환산하였다. 센서 입력부터 포즈 출력까지 걸리는 종단 지연은 측정하지 않았다.",
+    "static_definition": "별도 정지 조건에서 위치 잔차의 평균을 제거한 3축 벡터 RMS.",
+    "tradeoff": "저지연 설정은 빠른 운동의 오차와 위상 지연을 줄였으나, 정지 상태의 흔들림과 큰 이상치의 영향이 커지고 측정 누락 중 예측 오차도 커질 수 있다."
+  },
+  "limitations": [
+    "실제 데이터는 한 번의 녹화이고 외부 GT가 없다.",
+    "출력 비율 향상과 단시간 흔들림 지표 감소를 절대 정확도 개선으로 해석할 수 없다.",
+    "LED 좌표 제거는 실제 물리적 가림과 검출·ID 추적 복구를 포함하지 않는다.",
+    "위상 지연은 센서 입력부터 결과 출력까지의 전체 처리 시간과 다르다.",
+    "저지연 설정의 지연 감소에는 정지 흔들림과 이상치·측정 누락 대응의 손실이 따른다."
+  ],
+  "references": [
+    {
+      "id": "ebmer2024",
+      "authors": "G. Ebmer et al.",
+      "year": 2024,
+      "title": "Real-time 6-DoF pose estimation by an event-based camera using active LED markers",
+      "venue": "Proc. IEEE/CVF Winter Conf. Appl. Comput. Vis. (WACV)",
+      "poster_citation": "G. Ebmer et al., WACV, 2024."
+    },
+    {
+      "id": "censi2013",
+      "authors": "A. Censi, J. Strubel, C. Brandli, T. Delbruck, and D. Scaramuzza",
+      "year": 2013,
+      "title": "Low-latency localization by active LED markers tracking using a dynamic vision sensor",
+      "venue": "Proc. IEEE/RSJ Int. Conf. Intell. Robots Syst. (IROS)",
+      "poster_citation": "A. Censi et al., IROS, 2013."
+    },
+    {
+      "id": "kalman1960",
+      "authors": "R. E. Kalman",
+      "year": 1960,
+      "title": "A new approach to linear filtering and prediction problems",
+      "venue": "J. Basic Eng.",
+      "volume": "82",
+      "number": "1",
+      "pages": "35–45",
+      "poster_citation": "R. E. Kalman, J. Basic Eng., 1960."
+    }
+  ],
+  "provenance": {
+    "latest_paper": {
+      "path": "docs/thesis_final/졸업논문_최종본.tex",
+      "sha256": "1320544abeee3327e693e93a98b9a1c6dd0f9b192764d41616a5d9957f5db09c"
+    },
+    "readable_paper": {
+      "path": "docs/thesis_final/졸업논문_최종본.tex",
+      "sha256": "1320544abeee3327e693e93a98b9a1c6dd0f9b192764d41616a5d9957f5db09c"
+    },
+    "sim_pixel_noise": {
+      "path": "experiments/final_20261202/data/thesis_results/final_pixel_noise_05/summary.json",
+      "sha256": "0c45dd50fad650a5830d6bfdbcf67cc04efee138edfcedc954bbaa00b70fbdd8"
+    },
+    "sim_timestamp_jitter": {
+      "path": "experiments/final_20261202/data/thesis_results/final_timestamp_jitter_1000/summary.json",
+      "sha256": "4e29468f0ed525802e9b5ccecc9d19a454a137070b8e52946817bfe522bf57a0"
+    },
+    "sim_combined": {
+      "path": "experiments/final_20261202/data/thesis_results/final_combined_realistic/summary.json",
+      "sha256": "c1fd617cf08e5646cb45e132ab78e86fb6e5340a1541975275ab4ffa6cd95db1"
+    },
+    "real_runtime": {
+      "path": "experiments/final_20261202/data/thesis_results/latest_raw_6mark4_runtime_analysis/summary.json",
+      "sha256": "ae47779de60c84080d2131e733910c7a8929227b4a6f85fe8473625664062acd"
+    },
+    "occlusion_overall": {
+      "path": "experiments/final_20261202/data/thesis_results/occlusion_layout_20261118/summary_overall.csv",
+      "sha256": "c54e9f16d97bf6b341d2009b7c485bed872cb9d72d647f9e6a4c41f976af6100"
+    },
+    "occlusion_layout_view": {
+      "path": "experiments/final_20261202/data/thesis_results/occlusion_layout_20261118/summary_by_layout_view.csv",
+      "sha256": "fbe0fae325e1f5a8456ff0204da23c8cff92918e52d45d762881021d6862d37d"
+    },
+    "dynamic_heldout": {
+      "path": "experiments/final_20261202/data/thesis_results/adaptive_delay_20261118/summary.json",
+      "sha256": "0d9348004d75a7a2b7ba82271ed1ca450cf78d463a76c2fb53381a832b99b8a7"
+    }
+  },
+  "display_policy": "그래프의 길이와 계산에는 원본 full precision을 사용하고, 라벨에는 display 필드의 논문과 같은 반올림 값을 사용한다."
+}

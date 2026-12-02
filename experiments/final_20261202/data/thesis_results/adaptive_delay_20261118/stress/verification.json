@@ -1,0 +1,450 @@
+[
+  {
+    "name": "static_100hz_noise0_clean",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_spike1",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_spike3",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_gap10ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 1,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_gap50ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_gap100ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 10,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise0_gap300ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 30,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_clean",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_spike1",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_spike3",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_gap10ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 1,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_gap50ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_gap100ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 10,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_100hz_noise5_gap300ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 30,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_clean",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_spike1",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_spike3",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_gap10ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 1,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_gap50ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_gap100ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 10,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise0_gap300ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 30,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_clean",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_spike1",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_spike3",
+    "callbacks": 1200,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_gap10ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 1,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_gap50ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_gap100ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 10,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_100hz_noise5_gap300ms",
+    "callbacks": 1200,
+    "unavailable_callbacks": 30,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_clean",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_spike1",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_spike3",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_gap10ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_gap50ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 25,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_gap100ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 50,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise0_gap300ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 150,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_clean",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_spike1",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_spike3",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_gap10ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_gap50ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 25,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_gap100ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 50,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "static_500hz_noise5_gap300ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 150,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_clean",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_spike1",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_spike3",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_gap10ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_gap50ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 25,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_gap100ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 50,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise0_gap300ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 150,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_clean",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_spike1",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_spike3",
+    "callbacks": 6000,
+    "unavailable_callbacks": 0,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_gap10ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 5,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_gap50ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 25,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_gap100ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 50,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  },
+  {
+    "name": "burst_500hz_noise5_gap300ms",
+    "callbacks": 6000,
+    "unavailable_callbacks": 150,
+    "timestamps_shared": true,
+    "artificial_corruption_verified": true,
+    "experimental_methods_emit_no_gap_predictions": true
+  }
+]

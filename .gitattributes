@@ -1,0 +1,7 @@
+# Preserve frozen experiment bytes, including their original CSV CRLF/BOM.
+experiments/final_20261202/data/** -text -whitespace
+
+# Published documents and figures are binary artifacts.
+*.pdf binary
+*.pptx binary
+*.png binary

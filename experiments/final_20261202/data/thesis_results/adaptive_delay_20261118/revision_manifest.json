@@ -1,0 +1,45 @@
+{
+  "full_paper_pages": 12,
+  "summary_pages": 3,
+  "source_before_sha256": "f6c958a9d194a4f2d5f211973b2e114731dfe06eb68941c7e815bb799fc3ea0f",
+  "source_after_sha256": "ac20c65084b5147dae28935f2bedcef7714cc6316becf94d055e183f25b92c16",
+  "paper_pdf_sha256": "5de01d27465b21c8940734c72120d0f062b8c9964e5debfab5242af3c1ead14a",
+  "summary_pdf_sha256": "6bb2f23563a17a679c86c9274e4018c17f5adf71ba3e3195bc9ad0cbe3204e31",
+  "main_experiment": {
+    "runs": 48,
+    "callbacks": 345600,
+    "methods": [
+      "R0",
+      "R1_default",
+      "CV_lowlag",
+      "OneEuro_3D",
+      "Residual_blend"
+    ],
+    "metric_rows": 240,
+    "scope": "heldout observed-pose translation only; no production default changes",
+    "frozen_parameters_sha256": "4fd7c7f9c17bb70f0e63e9a2589f47c9bf0cfdbc389a367ae77eb020b2e25249"
+  },
+  "stress_experiment": {
+    "cases": 56,
+    "methods": [
+      "coherence",
+      "default",
+      "oneeuro",
+      "raw",
+      "responsive160k"
+    ],
+    "metric_rows": 280,
+    "limitations": "Artificial position corruption after PnP. Neither a measured sensor outlier rate nor an absolute latency claim. Missing outputs remain missing and have no assigned zero error."
+  },
+  "checks": [
+    "Frozen parameters predate heldout generation; hashes match",
+    "48 complete PnP replay traces validated",
+    "All methods compared on identical measured timestamps",
+    "Independent scalar least-squares phase and RMSE verification",
+    "OneEuro independent Python and prefix causality checks passed",
+    "56 pose perturbation cases validated",
+    "Independent scientific consistency review passed",
+    "Final PDFs visually reviewed; no undefined refs, missing glyphs or overfull boxes"
+  ],
+  "scope": "Observed-position remedies only; static smoothing and outlier suppression weaken. Missing prediction and physical system latency remain separate."
+}

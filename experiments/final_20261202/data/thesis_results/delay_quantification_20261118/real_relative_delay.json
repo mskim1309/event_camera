@@ -1,0 +1,179 @@
+{
+  "experiment": "Real-log paired R0/R1 relative signal alignment; no external GT",
+  "input": {
+    "path": "/home/minipc-16-b/Downloads/mskim/event_mocap_unified/result/pose_6mark4_auto_temporal.csv",
+    "sha256": "4cc1dca0f691d3f7d4a20521600362d287b52474ae75b0d886ac27484835f298"
+  },
+  "source_script_sha256": "a1806eed9cbbc28b99549b95e024d6906674535bdaca37f87a6e70e589553ffb",
+  "definition": {
+    "position_objective": "mean ||R0_position(t) - R1_position(t + tau)||^2 over a single fixed common target set",
+    "orientation_objective": "mean geodesic_SO3(R0_rotation(t), R1_rotation(t + tau))^2 over the same target set",
+    "positive_shift": "A positive tau means the filtered signal R1 follows the raw signal R0 later.",
+    "rotation_interpolation": "Shortest-arc quaternion Slerp; geodesic angle = 2*acos(abs(quaternion_dot)).",
+    "position_interpolation": "Piecewise linear in world camera-centre coordinates, millimetres.",
+    "interpolation_source": "Only paired raw-PnP/filtered-measurement rows; prediction-only rows excluded.",
+    "common_support": "A target is kept only if R0(t) and R1(t+tau) can be interpolated across <=10ms for every candidate tau. The target set never changes with tau.",
+    "target_interval_s": [
+      0.5,
+      29.09123
+    ],
+    "target_step_ms": 2.0,
+    "search_interval_ms": [
+      -100.0,
+      200.0
+    ],
+    "search_step_ms": 0.5,
+    "window_excitation_rule": "Report a translation window as sufficiently excited only with >=100 common targets and root-sum spatial standard deviation of raw positions >=5mm. This is a descriptive rule and is not a GT motion test."
+  },
+  "sampling": {
+    "duration_s": 29.59123,
+    "all_callback_rows": 14266,
+    "paired_measured_rows": 12895,
+    "callback_dt_percentiles_ms": {
+      "0": 1.2419999999995213,
+      "5": 1.637999999999984,
+      "50": 2.019000000000659,
+      "95": 2.548799999998862,
+      "99": 3.580440000000368,
+      "100": 17.604000000002173
+    },
+    "measured_dt_percentiles_ms": {
+      "0": 1.2419999999995213,
+      "5": 1.6350000000002751,
+      "50": 2.012000000000569,
+      "95": 2.8434499999988714,
+      "99": 6.851280000001089,
+      "100": 130.2019999999997
+    },
+    "original_paired_zero_shift_displacement_rms_mm": 13.302400139986723
+  },
+  "support": {
+    "nominal_target_count": 14296,
+    "common_target_count": 11311,
+    "fraction_retained": 0.7912003357582541,
+    "first_retained_target_s": 0.5,
+    "last_retained_target_s": 28.454000000000025,
+    "all_shifts_share_identical_targets": true,
+    "max_interpolation_neighbor_gap_ms": 10.0
+  },
+  "overall": {
+    "interval": "overall",
+    "begin_s": 0.5,
+    "end_s": 29.090000000000025,
+    "sample_count": 11311,
+    "raw_spatial_std_mm": 180.54110560712147,
+    "sufficient_translation_excitation": true,
+    "position_best_shift_ms": 4.500000000000001,
+    "position_zero_shift_rms_mm": 10.655768006088588,
+    "position_best_shift_rms_mm": 10.381764725226777,
+    "position_minimum_at_search_boundary": false,
+    "rotation_best_shift_ms": 0.5,
+    "rotation_zero_shift_rms_deg": 0.46763348530168136,
+    "rotation_best_shift_rms_deg": 0.44054610565670493,
+    "rotation_minimum_at_search_boundary": false
+  },
+  "nonoverlapping_5s_windows": [
+    {
+      "interval": "0.5-5.5s",
+      "begin_s": 0.5,
+      "end_s": 5.5,
+      "sample_count": 2344,
+      "raw_spatial_std_mm": 68.12727795849058,
+      "sufficient_translation_excitation": true,
+      "position_best_shift_ms": 2.5,
+      "position_zero_shift_rms_mm": 9.393736349006948,
+      "position_best_shift_rms_mm": 9.211627303475053,
+      "position_minimum_at_search_boundary": false,
+      "rotation_best_shift_ms": 0.5,
+      "rotation_zero_shift_rms_deg": 0.43719265954175235,
+      "rotation_best_shift_rms_deg": 0.4163392867288122,
+      "rotation_minimum_at_search_boundary": false
+    },
+    {
+      "interval": "5.5-10.5s",
+      "begin_s": 5.5,
+      "end_s": 10.5,
+      "sample_count": 2026,
+      "raw_spatial_std_mm": 108.40230754000679,
+      "sufficient_translation_excitation": true,
+      "position_best_shift_ms": 7.0,
+      "position_zero_shift_rms_mm": 12.344787835832122,
+      "position_best_shift_rms_mm": 11.995888111561216,
+      "position_minimum_at_search_boundary": false,
+      "rotation_best_shift_ms": 1.0,
+      "rotation_zero_shift_rms_deg": 0.5456684346950432,
+      "rotation_best_shift_rms_deg": 0.5111483815957152,
+      "rotation_minimum_at_search_boundary": false
+    },
+    {
+      "interval": "10.5-15.5s",
+      "begin_s": 10.5,
+      "end_s": 15.5,
+      "sample_count": 2500,
+      "raw_spatial_std_mm": 100.01278665508046,
+      "sufficient_translation_excitation": true,
+      "position_best_shift_ms": 5.0,
+      "position_zero_shift_rms_mm": 11.215474637151416,
+      "position_best_shift_rms_mm": 10.846940110448537,
+      "position_minimum_at_search_boundary": false,
+      "rotation_best_shift_ms": 1.0,
+      "rotation_zero_shift_rms_deg": 0.4652983519435385,
+      "rotation_best_shift_rms_deg": 0.4337346728919768,
+      "rotation_minimum_at_search_boundary": false
+    },
+    {
+      "interval": "15.5-20.5s",
+      "begin_s": 15.5,
+      "end_s": 20.5,
+      "sample_count": 1775,
+      "raw_spatial_std_mm": 127.26945992899421,
+      "sufficient_translation_excitation": true,
+      "position_best_shift_ms": 4.500000000000001,
+      "position_zero_shift_rms_mm": 6.997458396152294,
+      "position_best_shift_rms_mm": 6.778959971198689,
+      "position_minimum_at_search_boundary": false,
+      "rotation_best_shift_ms": 1.0,
+      "rotation_zero_shift_rms_deg": 0.3038055443716854,
+      "rotation_best_shift_rms_deg": 0.2847367153590401,
+      "rotation_minimum_at_search_boundary": false
+    },
+    {
+      "interval": "20.5-25.5s",
+      "begin_s": 20.5,
+      "end_s": 25.5,
+      "sample_count": 1830,
+      "raw_spatial_std_mm": 157.03082373462885,
+      "sufficient_translation_excitation": true,
+      "position_best_shift_ms": 4.500000000000001,
+      "position_zero_shift_rms_mm": 10.399044736583706,
+      "position_best_shift_rms_mm": 10.134707535186791,
+      "position_minimum_at_search_boundary": false,
+      "rotation_best_shift_ms": 1.0,
+      "rotation_zero_shift_rms_deg": 0.42261165708599696,
+      "rotation_best_shift_rms_deg": 0.3926433960092366,
+      "rotation_minimum_at_search_boundary": false
+    }
+  ],
+  "validation": [
+    {
+      "expected_shift_ms": 20.0,
+      "recovered_position_shift_ms": 20.0,
+      "recovered_orientation_shift_ms": 20.0,
+      "passed": true
+    },
+    {
+      "expected_shift_ms": -10.0,
+      "recovered_position_shift_ms": -10.0,
+      "recovered_orientation_shift_ms": -10.0,
+      "passed": true
+    }
+  ],
+  "limitations": [
+    "This is relative signal alignment against noisy R0, not GT-based absolute delay or end-to-end sensor/computation latency.",
+    "Temporal filtering, outlier rejection, amplitude distortion and PnP noise can affect the fitted shift and residual.",
+    "The historical pose CSV stores rounded values and is a single recording.",
+    "Interpolation provides a finer numerical search grid than the roughly2ms sample interval; it does not provide independent sub-sample timing accuracy.",
+    "The zero-shift and best-shift RMS values describe disagreement between two streams. Their reduction is not a denoising or accuracy improvement measurement.",
+    "Time gaps are conservatively excluded for every tested shift, so the fixed common subset is not representative of all callbacks or missing-output intervals."
+  ]
+}

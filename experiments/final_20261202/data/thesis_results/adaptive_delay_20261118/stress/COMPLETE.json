@@ -1,0 +1,12 @@
+{
+  "cases": 56,
+  "methods": [
+    "coherence",
+    "default",
+    "oneeuro",
+    "raw",
+    "responsive160k"
+  ],
+  "metric_rows": 280,
+  "limitations": "Artificial position corruption after PnP. Neither a measured sensor outlier rate nor an absolute latency claim. Missing outputs remain missing and have no assigned zero error."
+}

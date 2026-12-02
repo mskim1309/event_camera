@@ -1,0 +1,745 @@
+{
+  "schema_version": "1.0",
+  "snapshot_name": "final_20261202",
+  "created_utc": "2026-12-02T06:04:01.450708+00:00",
+  "source_project_root": "event_mocap_unified",
+  "snapshot_data_root": "data",
+  "path_convention": "project_relative_path is relative to event_mocap_unified; snapshot_relative_path is relative to experiments/final_20261202.",
+  "files_count": 74,
+  "total_bytes": 17096782,
+  "total_mib": 16.30476188659668,
+  "selected_files_count": 74,
+  "missing_count": 0,
+  "missing_files": [],
+  "verification": {
+    "all_copied_files_sha256_match_source": true,
+    "source_bytes_unchanged_during_copy": true,
+    "existing_different_snapshot_files_replaced": false
+  },
+  "selection_scope_notes": [
+    "Original files were copied byte-for-byte. No experiment was run and no source/result file was edited.",
+    "V: all five selected summary/ground-truth/raw-PnP/filtered-PnP files are retained for each of the three cited final simulation conditions.",
+    "VI: the real temporal, raw pose, frame and correspondence CSVs are retained because final figures, raw-pose pairing checks, observation regeneration and reprojection-error audit depend on them.",
+    "VII: aggregate/per-run metrics, experiment definitions, four marker layouts and the exact tracked real observation input are retained; per-callback replay traces and regenerable synthetic inputs are excluded.",
+    "VIII: fixed candidate parameters, held-out definitions/validation, aggregate and per-run results, real relative-alignment results, pose-level stress results and small parameter-selection records are retained.",
+    "The earlier delay study is represented only by small summary, definition, provenance and real relative-alignment records; its bulky replay inputs/outputs are excluded.",
+    "Historical spec/job/hash files may contain machine-specific absolute paths and hashes of omitted generated artifacts. They remain unchanged as historical audit records; this manifest alone enumerates the files in the curated data snapshot.",
+    "Some retained dynamic summaries and validation records include exploratory comparison methods that were omitted from the final compact thesis; the final thesis uses only R0, R1_default and CV_lowlag for its main dynamic comparison.",
+    "Historical IV single-factor values are preserved in the final thesis and figure-generation source. The exact original run seed/source was not recovered, so those values support exact figure regeneration but not a claim of identical original-experiment rerun.",
+    "No .raw recordings, build artifacts, caches, large per-callback trace collections or redundant draft documents are included."
+  ],
+  "groups": {
+    "VI_real_recorded_inputs": {
+      "files": 4,
+      "bytes": 9552693
+    },
+    "VIII_dynamic_aggregates_and_provenance": {
+      "files": 10,
+      "bytes": 269304
+    },
+    "VIII_parameter_selection_record": {
+      "files": 2,
+      "bytes": 56263
+    },
+    "VIII_heldout_definition_and_validation": {
+      "files": 2,
+      "bytes": 65477
+    },
+    "VIII_real_relative_alignment": {
+      "files": 2,
+      "bytes": 16244
+    },
+    "VIII_stress_definition_and_results": {
+      "files": 7,
+      "bytes": 251861
+    },
+    "earlier_delay_small_audit_record": {
+      "files": 14,
+      "bytes": 456913
+    },
+    "V_final_simulation": {
+      "files": 15,
+      "bytes": 822132
+    },
+    "VI_real_runtime_summary": {
+      "files": 2,
+      "bytes": 32936
+    },
+    "VII_occlusion_aggregates_and_spec": {
+      "files": 11,
+      "bytes": 2387324
+    },
+    "VII_occlusion_layouts_and_real_observations": {
+      "files": 5,
+      "bytes": 3185635
+    }
+  },
+  "files": [
+    {
+      "project_relative_path": "result/pose_6mark4_auto_correspondence.csv",
+      "snapshot_relative_path": "data/result/pose_6mark4_auto_correspondence.csv",
+      "bytes": 5155128,
+      "sha256": "ad6d430857d5ea0b0b783597b3ca389c1066c54c9f964703346776ed1487b128",
+      "selection_groups": [
+        "VI_real_recorded_inputs"
+      ]
+    },
+    {
+      "project_relative_path": "result/pose_6mark4_auto_frame.csv",
+      "snapshot_relative_path": "data/result/pose_6mark4_auto_frame.csv",
+      "bytes": 1021126,
+      "sha256": "3add795145b9d98e0544ccb6b4a5e5fb1268007ce30fd5bcbbfc0b5a2c850fe1",
+      "selection_groups": [
+        "VI_real_recorded_inputs"
+      ]
+    },
+    {
+      "project_relative_path": "result/pose_6mark4_auto_raw.csv",
+      "snapshot_relative_path": "data/result/pose_6mark4_auto_raw.csv",
+      "bytes": 791191,
+      "sha256": "3b3638e00151eeb6f7536993c2cd70503f0838c8297ecb356c56531a0fbb11f1",
+      "selection_groups": [
+        "VI_real_recorded_inputs"
+      ]
+    },
+    {
+      "project_relative_path": "result/pose_6mark4_auto_temporal.csv",
+      "snapshot_relative_path": "data/result/pose_6mark4_auto_temporal.csv",
+      "bytes": 2585248,
+      "sha256": "4cc1dca0f691d3f7d4a20521600362d287b52474ae75b0d886ac27484835f298",
+      "selection_groups": [
+        "VI_real_recorded_inputs"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/COMPLETE.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/COMPLETE.json",
+      "bytes": 347,
+      "sha256": "a642019a5a57dbfdb4829986d9d1ca9efe92303b8195e5ba3fe15bddce32a232",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/artifact_sha256.txt",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/artifact_sha256.txt",
+      "bytes": 74101,
+      "sha256": "b99869925231e3a9423ff49f81a6f0ae42ffdd327204c4b674bd96953bc43089",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/development/cv_spec.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/development/cv_spec.json",
+      "bytes": 52372,
+      "sha256": "8acbf287446970158f267fc9952a3e8311f5407384ecad0b75c0023d6286f03a",
+      "selection_groups": [
+        "VIII_parameter_selection_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/development/cv_summary.csv",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/development/cv_summary.csv",
+      "bytes": 3891,
+      "sha256": "35c46476c3f07cf80f0445cc1ddec74263ede8f82ff9f201bb021d4bca1e0847",
+      "selection_groups": [
+        "VIII_parameter_selection_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/frozen_candidates.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/frozen_candidates.json",
+      "bytes": 1087,
+      "sha256": "4fd7c7f9c17bb70f0e63e9a2589f47c9bf0cfdbc389a367ae77eb020b2e25249",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/holdout/heldout_pnp_validation.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/holdout/heldout_pnp_validation.json",
+      "bytes": 11911,
+      "sha256": "ff8298c7a3beee4e9af7b8b5c9505c3c92f2b8cb4816dd81474f4deac0d318f7",
+      "selection_groups": [
+        "VIII_heldout_definition_and_validation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/holdout/heldout_spec.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/holdout/heldout_spec.json",
+      "bytes": 53566,
+      "sha256": "f21db2c69970c912d365bd1904b6d8e7eea821a3c33908824c0eb38c456e04a8",
+      "selection_groups": [
+        "VIII_heldout_definition_and_validation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/method_references.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/method_references.json",
+      "bytes": 523,
+      "sha256": "369c38c120ce9d241f22cb64a72f1fd0d4c0478278a87790b074894e660ff1d5",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/metrics_by_run.csv",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/metrics_by_run.csv",
+      "bytes": 42177,
+      "sha256": "14fd12e1b72a84864d4959e12082fb93a0cc951cf78c34fd8b50e2693a1c5d93",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/one_euro_implementation_checks.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/one_euro_implementation_checks.json",
+      "bytes": 2306,
+      "sha256": "029b32591c2c2b16cac12eed8979336af9e58dd7b0e5a4a286c2abac1fe9c2e4",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/real/relative_alignment.csv",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/real/relative_alignment.csv",
+      "bytes": 2885,
+      "sha256": "f6edd2cd19f72d4c93af0ba0f452029011de1a1d18e5f5dd80f19125efa4e079",
+      "selection_groups": [
+        "VIII_real_relative_alignment"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/real/relative_alignment.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/real/relative_alignment.json",
+      "bytes": 13359,
+      "sha256": "3c3921ac6701cb62137dde72be04df1e730a94035d63768d5a7a826832f71ba3",
+      "selection_groups": [
+        "VIII_real_relative_alignment"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/revision_manifest.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/revision_manifest.json",
+      "bytes": 1875,
+      "sha256": "a5694dd0facf4fa0f3f935c82c02d895c09f778a7b5fbf913dfdd6b8eb503e85",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/source_hashes.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/source_hashes.json",
+      "bytes": 2381,
+      "sha256": "d7a1ed3403bc7f7b69ddc992a6afe5bb7b70789593b9bef187c7db3e95f700f5",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/COMPLETE.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/COMPLETE.json",
+      "bytes": 334,
+      "sha256": "d59948d74768db854c7e1fd4d5d1cd8c3b6f2fa6a9e99a308d488b49bf095750",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/source_hashes.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/source_hashes.json",
+      "bytes": 995,
+      "sha256": "f3b550c6a66b76c2b19771862f4e2c9720df8363179646203d559996d807b140",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/stress_metrics.csv",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/stress_metrics.csv",
+      "bytes": 40689,
+      "sha256": "bbfe3373e5760b7bb741cbea7ed5b405d3f58bf95f826d503144f757fe398f7b",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/stress_metrics.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/stress_metrics.json",
+      "bytes": 158440,
+      "sha256": "0ef7ac6e5b102df1ef00c52564c876360146df7b611ae0e87449d6f760bbc403",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/stress_spec.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/stress_spec.json",
+      "bytes": 34959,
+      "sha256": "53f8b2908cc547b968b6d32565dd121da52fdd90f5727e3274e29cb84496860d",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/verification.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/verification.json",
+      "bytes": 13366,
+      "sha256": "af7d9fb1cbb7dfc073e59b187e7a33b4fde2bcf0ce0383865190a64e94f7c675",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/stress/교란_민감도_점검_해석.txt",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/stress/교란_민감도_점검_해석.txt",
+      "bytes": 3078,
+      "sha256": "143348fc262ad08d25cb7c001b5ca280c8846fefd9c9674c6838efa55e61c87e",
+      "selection_groups": [
+        "VIII_stress_definition_and_results"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/summary.csv",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/summary.csv",
+      "bytes": 33664,
+      "sha256": "5f3b96066e2824fe45f7ecdbff69fbe185edffd7699997fff12373f191d4f8fe",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/adaptive_delay_20261118/summary.json",
+      "snapshot_relative_path": "data/thesis_results/adaptive_delay_20261118/summary.json",
+      "bytes": 110843,
+      "sha256": "0d9348004d75a7a2b7ba82271ed1ca450cf78d463a76c2fb53381a832b99b8a7",
+      "selection_groups": [
+        "VIII_dynamic_aggregates_and_provenance"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/COMPLETE.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/COMPLETE.json",
+      "bytes": 204,
+      "sha256": "f0f1901e2bb46791bb7390dba49c22b0bfd354f70a72c651567b8054cc2eb67e",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/diagnostics_summary.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/diagnostics_summary.json",
+      "bytes": 8345,
+      "sha256": "9e8ddc4f8a80bd7269d1146931f5949630e81a78a1dcc543fc31f940713a5efa",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/experiment_spec.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/experiment_spec.json",
+      "bytes": 32937,
+      "sha256": "a57a220a00f7a14866c853861feae5ea2df1332b8ebe2f916371bfb6f79e7ff3",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/filter_runner_verification.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/filter_runner_verification.json",
+      "bytes": 443,
+      "sha256": "5422244144a4e37bb9d04279ff72292cdf794d0c066fcfb0d6368ac000bf7931",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/metric_validation.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/metric_validation.json",
+      "bytes": 351,
+      "sha256": "326bccc308e1e5023794fd71f4eaf4744263d29ed2108a2fbc110968d5191315",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/metrics_by_run.csv",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/metrics_by_run.csv",
+      "bytes": 45832,
+      "sha256": "eea25d1e85594074042b09865467b383e24213da065d614aedae625f1350c055",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/production_replay_validation.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/production_replay_validation.json",
+      "bytes": 136,
+      "sha256": "912bc9cfa5608a02137a85bf2f71a98e41c6a3378d636d71fbaf763df4f433d8",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/real_relative_delay.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/real_relative_delay.json",
+      "bytes": 7539,
+      "sha256": "674c96649eb27460119e3e1b4f50208ca440ae2dfe6d3b39b7d6a055027d94c9",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/real_relative_delay_scan.csv",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/real_relative_delay_scan.csv",
+      "bytes": 217581,
+      "sha256": "5e712823957fcf1b43ecc0f2dd2745d9794056f30df4a45855e39f2a9fa626fa",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/real_relative_delay_windows.csv",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/real_relative_delay_windows.csv",
+      "bytes": 1249,
+      "sha256": "a85d09a053afdebdb53119b8be1b376c0ee85a8940a5be567bfe24411d1aa7df",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/revision_manifest.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/revision_manifest.json",
+      "bytes": 1191,
+      "sha256": "0f0813c446a549482b33ec4fef9c02ad44f89c01be7c95eed67094c10a3f0511",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/source_hashes.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/source_hashes.json",
+      "bytes": 2347,
+      "sha256": "3650e47cee478a8c5fc79c60ca4fdc96bcf40d450a39f1162b788854c607aa60",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/summary.csv",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/summary.csv",
+      "bytes": 33620,
+      "sha256": "8b12e431e564b5f250d86f197aab90d424ca64871cb0ab9c038c8a6a9d844480",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/delay_quantification_20261118/summary.json",
+      "snapshot_relative_path": "data/thesis_results/delay_quantification_20261118/summary.json",
+      "bytes": 105138,
+      "sha256": "c0c71a84e58e0e1604c8d0e809cddf5457a1830e89e8b94f5cd2ca3954a4ec40",
+      "selection_groups": [
+        "earlier_delay_small_audit_record"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_combined_realistic/ground_truth.csv",
+      "snapshot_relative_path": "data/thesis_results/final_combined_realistic/ground_truth.csv",
+      "bytes": 80045,
+      "sha256": "e333e8dc23e9966ef46f8cd51bb3be703770e62a3292bff72c098b5e542bdb1d",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_combined_realistic/production_warmstart_pnp.csv",
+      "snapshot_relative_path": "data/thesis_results/final_combined_realistic/production_warmstart_pnp.csv",
+      "bytes": 86615,
+      "sha256": "8c9012f5334fc1edaf06d6baccc22db73b2fdd9c78b42eaca0d848565f6edbe3",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_combined_realistic/robust_temporal_filter.csv",
+      "snapshot_relative_path": "data/thesis_results/final_combined_realistic/robust_temporal_filter.csv",
+      "bytes": 104757,
+      "sha256": "8f11f5cb1cc0ff50cba4cd08564096301242b503de674a37c12d60caf63331c0",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_combined_realistic/summary.json",
+      "snapshot_relative_path": "data/thesis_results/final_combined_realistic/summary.json",
+      "bytes": 1796,
+      "sha256": "c1fd617cf08e5646cb45e132ab78e86fb6e5340a1541975275ab4ffa6cd95db1",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_combined_realistic/summary.md",
+      "snapshot_relative_path": "data/thesis_results/final_combined_realistic/summary.md",
+      "bytes": 488,
+      "sha256": "b0b25c50166929c450399e5b7de0545c276a15e0a02f1e661d53f2723a0073a2",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_pixel_noise_05/ground_truth.csv",
+      "snapshot_relative_path": "data/thesis_results/final_pixel_noise_05/ground_truth.csv",
+      "bytes": 80045,
+      "sha256": "e333e8dc23e9966ef46f8cd51bb3be703770e62a3292bff72c098b5e542bdb1d",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_pixel_noise_05/production_warmstart_pnp.csv",
+      "snapshot_relative_path": "data/thesis_results/final_pixel_noise_05/production_warmstart_pnp.csv",
+      "bytes": 86606,
+      "sha256": "996ad6fb3aed965f0d22c0a96ade73e4a9e43802ba8e4c9cf4a35979b25a4b09",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_pixel_noise_05/robust_temporal_filter.csv",
+      "snapshot_relative_path": "data/thesis_results/final_pixel_noise_05/robust_temporal_filter.csv",
+      "bytes": 105105,
+      "sha256": "0b239ad55e404342dcb5c35bcbda77fcdd513dd8de0e9ec94b8571bd62acb554",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_pixel_noise_05/summary.json",
+      "snapshot_relative_path": "data/thesis_results/final_pixel_noise_05/summary.json",
+      "bytes": 1765,
+      "sha256": "0c45dd50fad650a5830d6bfdbcf67cc04efee138edfcedc954bbaa00b70fbdd8",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_pixel_noise_05/summary.md",
+      "snapshot_relative_path": "data/thesis_results/final_pixel_noise_05/summary.md",
+      "bytes": 487,
+      "sha256": "15080f264289a0e9a954699b7329a0e2d100b9744422b34f1cf549f4008e2cf4",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_timestamp_jitter_1000/ground_truth.csv",
+      "snapshot_relative_path": "data/thesis_results/final_timestamp_jitter_1000/ground_truth.csv",
+      "bytes": 80045,
+      "sha256": "e333e8dc23e9966ef46f8cd51bb3be703770e62a3292bff72c098b5e542bdb1d",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_timestamp_jitter_1000/production_warmstart_pnp.csv",
+      "snapshot_relative_path": "data/thesis_results/final_timestamp_jitter_1000/production_warmstart_pnp.csv",
+      "bytes": 86633,
+      "sha256": "ae097911c4c3c68f02a2e07625b3794bc48ad2853846347cea3a5e4f7d017b35",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_timestamp_jitter_1000/robust_temporal_filter.csv",
+      "snapshot_relative_path": "data/thesis_results/final_timestamp_jitter_1000/robust_temporal_filter.csv",
+      "bytes": 105491,
+      "sha256": "fdb9440aaa14e91bfe2deff7784040fbd730b78c99582538cbf91c2e440ebd7c",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_timestamp_jitter_1000/summary.json",
+      "snapshot_relative_path": "data/thesis_results/final_timestamp_jitter_1000/summary.json",
+      "bytes": 1768,
+      "sha256": "4e29468f0ed525802e9b5ccecc9d19a454a137070b8e52946817bfe522bf57a0",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/final_timestamp_jitter_1000/summary.md",
+      "snapshot_relative_path": "data/thesis_results/final_timestamp_jitter_1000/summary.md",
+      "bytes": 486,
+      "sha256": "73da68f5c01e8279f6b3675d1940682801625de51cc789dfe1d0d6b4be33e998",
+      "selection_groups": [
+        "V_final_simulation"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/latest_raw_6mark4_runtime_analysis/summary.json",
+      "snapshot_relative_path": "data/thesis_results/latest_raw_6mark4_runtime_analysis/summary.json",
+      "bytes": 31304,
+      "sha256": "ae47779de60c84080d2131e733910c7a8929227b4a6f85fe8473625664062acd",
+      "selection_groups": [
+        "VI_real_runtime_summary"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/latest_raw_6mark4_runtime_analysis/summary.md",
+      "snapshot_relative_path": "data/thesis_results/latest_raw_6mark4_runtime_analysis/summary.md",
+      "bytes": 1632,
+      "sha256": "76d40ad44feedfa60b127b351961af0a97d64c543e6e3a5739d5dbc6a6ac8e34",
+      "selection_groups": [
+        "VI_real_runtime_summary"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/COMPLETE.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/COMPLETE.json",
+      "bytes": 199,
+      "sha256": "1346bb8f4585d03c5cfddc41a5307b55e71bc8e31ea556d637551e2a05c3f75d",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/artifact_sha256.txt",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/artifact_sha256.txt",
+      "bytes": 105003,
+      "sha256": "2d3ad166cd24f0b0698e1aab1c9027f02f2a575eb4940c4b1a96cfa04fdcc01b",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/experiment_spec.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/experiment_spec.json",
+      "bytes": 750649,
+      "sha256": "9634740d4dfbee3f8712ab2349b4ae82cee0b110f3fc4a790d2b80e1559f6890",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/historical_baseline_comparison.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/historical_baseline_comparison.json",
+      "bytes": 386,
+      "sha256": "98c058f6b3f545b67909afef43771648ba444fd31673348228aa8f340be24e5c",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/inputs/marker_compact_xy.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/inputs/marker_compact_xy.json",
+      "bytes": 974,
+      "sha256": "28b57191bf0fa821ac49e99efc4332a2af9f9afd06b5abc2271a3639cf5af4f6",
+      "selection_groups": [
+        "VII_occlusion_layouts_and_real_observations"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/inputs/marker_original.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/inputs/marker_original.json",
+      "bytes": 808,
+      "sha256": "77949ac43d4b8680dd0fa3a9471d7dd8f7f78ae7e2822f9ca41e026c83647ada",
+      "selection_groups": [
+        "VII_occlusion_layouts_and_real_observations"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/inputs/marker_shallow_z.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/inputs/marker_shallow_z.json",
+      "bytes": 805,
+      "sha256": "1e5de20f285563f41a2f17dbbd0a206d7e1265fa039f0740a28bac434ddc5337",
+      "selection_groups": [
+        "VII_occlusion_layouts_and_real_observations"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/inputs/marker_staggered.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/inputs/marker_staggered.json",
+      "bytes": 920,
+      "sha256": "2136ed17762aff6a4a6a51fa39ad12c4c75f1741dc84739d9c23f58583b13afd",
+      "selection_groups": [
+        "VII_occlusion_layouts_and_real_observations"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/inputs/real_6mark4.txt",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/inputs/real_6mark4.txt",
+      "bytes": 3182128,
+      "sha256": "063f16f64b5727e73189e854ab6b3c7c0f0dc91240884828e29c0b115141a591",
+      "selection_groups": [
+        "VII_occlusion_layouts_and_real_observations"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/jobs.tsv",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/jobs.tsv",
+      "bytes": 418889,
+      "sha256": "673a7cc7b4d7c70ac90ce4576ab19ad3cbbd9a345dfa7e08273c6aeb7cd8d4b5",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/metrics_by_run_phase.csv",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/metrics_by_run_phase.csv",
+      "bytes": 1016133,
+      "sha256": "cf6bcadd1fdfc52869a6087cad677e712e4aa189150db1249212643f2137df6c",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/summary.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/summary.json",
+      "bytes": 33740,
+      "sha256": "f7c1588816c63362038dfa1fa94051da1c5bfcc711611414d1ce9f880c898ad5",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/summary_by_layout_view.csv",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/summary_by_layout_view.csv",
+      "bytes": 7791,
+      "sha256": "fbe0fae325e1f5a8456ff0204da23c8cff92918e52d45d762881021d6862d37d",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/summary_by_mask.csv",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/summary_by_mask.csv",
+      "bytes": 52921,
+      "sha256": "c9e0e7a039eba3937bd3307d8a2f9d3fdd6bcbbe325fdb79f67c66bc68933bdc",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/summary_overall.csv",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/summary_overall.csv",
+      "bytes": 1298,
+      "sha256": "c54e9f16d97bf6b341d2009b7c485bed872cb9d72d647f9e6a4c41f976af6100",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    },
+    {
+      "project_relative_path": "thesis_results/occlusion_layout_20261118/검증결과.json",
+      "snapshot_relative_path": "data/thesis_results/occlusion_layout_20261118/검증결과.json",
+      "bytes": 315,
+      "sha256": "a6c7a2c7b071bd4f62ad148e1fa70cbd0ef83bc2e179712a6c2fb2726fa7f7ca",
+      "selection_groups": [
+        "VII_occlusion_aggregates_and_spec"
+      ]
+    }
+  ]
+}

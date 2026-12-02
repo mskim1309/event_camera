@@ -1,0 +1,24 @@
+{
+  "selection_data": "Prior experiment development traces; CV sigma grid uses seed42 only. Alternatives were explored on prior seeds42–44. New seed101–103 and new frequencies not yet generated or evaluated.",
+  "frozen_before_holdout": true,
+  "cv_lowlag": {
+    "process_accel_std_mm_s2": 160000.0,
+    "measurement_std_mm": 15.0,
+    "orientation_alpha": 0.35,
+    "orientation_beta": 0.025
+  },
+  "one_euro_3d": {
+    "min_cutoff_hz": 1.0,
+    "beta_hz_per_mm_s": 0.3,
+    "derivative_cutoff_hz": 3.0,
+    "deadband_mm_s": 0.0
+  },
+  "coherence_blend": {
+    "mean_time_constant_s": 0.04,
+    "residual_scale_mm": 4.0,
+    "power": 4.0,
+    "formula": "e=production_default_output-raw; m=exp_lowpass(e,tau); gamma=1/(1+(norm(m)/scale)^power); y=raw+gamma*e"
+  },
+  "evaluation": "translation-only remedies; keep original orientation; no GT or motion-label routing. All predefined candidates evaluated with no retuning on holdout.",
+  "intent": "Lower motion tracking delay and simultaneous position RMSE with transparent loss of static smoothing; no end-to-end latency claim."
+}
