@@ -33,6 +33,7 @@ Python 의존성은 `requirements.txt`에 있습니다. 글꼴 변환에는 `/us
 python3 -m pip install -r docs/thesis_final/requirements.txt
 python3 docs/thesis_final/scripts/make_pipeline_figure.py
 python3 docs/thesis_final/scripts/make_final_figures.py
+matlab -batch "addpath('docs/thesis_final/scripts'); make_3d_trajectory_figure"
 python3 docs/thesis_final/scripts/make_occlusion_figure.py
 python3 docs/thesis_final/scripts/make_delay_figure.py
 ```
@@ -41,6 +42,7 @@ python3 docs/thesis_final/scripts/make_delay_figure.py
 | --- | --- | --- |
 | `make_pipeline_figure.py` | 그림 1 처리 흐름 | 스크립트에 정의한 도식 |
 | `make_final_figures.py` | 그림 2 단일 요인 위치 오차, 그림 3 필터 전후 오차, 그림 4 실제 출력 안정성 | 표 2의 보존값, 합성 실험 요약 3개, 실제 포즈 CSV |
+| `make_3d_trajectory_figure.m` | 실제 데이터의 필터 전후 3D 위치 궤적 | 실제 포즈 CSV |
 | `make_occlusion_figure.py` | 그림 5 부분 가림과 공간 배치 | 가림 실험 집계 CSV 2개 |
 | `make_delay_figure.py` | 그림 6 위치 위상 지연과 위치 오차 | 별도 평가 시드의 동적 실험 요약 |
 
